@@ -144,7 +144,7 @@ Przysługują Państwu następujące prawa (w granicach przewidzianych przez ROD
 - **cofnięcie zgody** na powiadomienia push — w dowolnym momencie przez ustawienia systemu Android/iOS (cofnięcie zgody nie wpływa na zgodność z prawem przetwarzania sprzed cofnięcia);
 - **wniesienie skargi** do organu nadzorczego — **Prezes Urzędu Ochrony Danych Osobowych** (ul. Stawki 2, 00-193 Warszawa, https://uodo.gov.pl).
 
-W celu realizacji praw prosimy o kontakt: **[adres e-mail z § 1]**. Odpowiemy bez zbędnej zwłoki, nie później niż w terminach wynikających z RODO (zwykle do jednego miesiąca, z możliwością przedłużenia w uzasadnionych przypadkach).
+W celu realizacji praw prosimy o kontakt: **sweat.it.kontakt@gmail.com**. Odpowiemy bez zbędnej zwłoki, nie później niż w terminach wynikających z RODO (zwykle do jednego miesiąca, z możliwością przedłużenia w uzasadnionych przypadkach).
 
 ---
 
