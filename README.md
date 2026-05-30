@@ -1,6 +1,6 @@
 # Polityka prywatności aplikacji Manufaktura
 
-Niniejsza polityka prywatności opisuje, w jaki sposób przetwarzane są dane osobowe w związku z korzystaniem z aplikacji mobilnej **Manufaktura**.
+Niniejsza polityka prywatności opisuje, w jaki sposób przetwarzane są dane osobowe w związku z korzystaniem z aplikacji mobilnej **Gorąca Pączkarnia**.
 
 ---
 
