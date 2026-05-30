@@ -1,4 +1,4 @@
-# Polityka prywatności aplikacji Manufaktura
+# Polityka prywatności aplikacji Gorąca Pączkarnia
 
 Niniejsza polityka prywatności opisuje, w jaki sposób przetwarzane są dane osobowe w związku z korzystaniem z aplikacji mobilnej **Gorąca Pączkarnia**.
 
@@ -12,7 +12,7 @@ Administratorem danych osobowych w rozumieniu rozporządzenia Parlamentu Europej
 Adres: **Ameriga Vespucciego 43/31, 51-505 Wrocław**  
 E-mail kontaktowy w sprawach prywatności: **sweat.it.kontakt@gmail.com**
 
-Aplikacja służy do obsługi produkcji i sprzedaży w Manufakturze. Nie jest przeznaczona do publicznej dystrybucji masowej - korzystają wyłącznie osoby uprawnione przez administratora.
+Aplikacja służy do obsługi produkcji i sprzedaży w lokalach produkujących wypieki. Nie jest przeznaczona do publicznej dystrybucji masowej - korzystają wyłącznie osoby uprawnione przez administratora.
 
 ---
 
@@ -20,7 +20,7 @@ Aplikacja służy do obsługi produkcji i sprzedaży w Manufakturze. Nie jest pr
 
 Polityka dotyczy:
 
-- aplikacji mobilnej Manufaktura na systemy Android i iOS;
+- aplikacji mobilnej Gorąca Pączkarnia na systemy Android i iOS;
 - powiązanych usług w chmurze (m.in. Firebase, Google Sign-In, powiadomienia push);
 - danych zapisywanych w bazie w związku z działaniem aplikacji.
 
